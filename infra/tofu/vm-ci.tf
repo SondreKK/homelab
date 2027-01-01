@@ -16,11 +16,12 @@ resource "proxmox_virtual_environment_vm" "vm_ci" {
   on_boot = true
 
   cpu {
-    cores = 2
+    cores = 4
+    type  = "host"
   }
 
   memory {
-    dedicated = 4096
+    dedicated = 6144
   }
 
   disk {
