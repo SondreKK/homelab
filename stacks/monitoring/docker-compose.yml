@@ -49,7 +49,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 256m
+          memory: 512m
           cpus: "0.25"
         reservations:
           memory: 64m
@@ -115,7 +115,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 512m
+          memory: 1g
           cpus: "0.5"
         reservations:
           memory: 128m
