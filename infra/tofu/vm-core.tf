@@ -17,7 +17,7 @@ resource "proxmox_virtual_environment_vm" "vm_core" {
   }
 
   memory {
-    dedicated = 10240
+    dedicated = 8192
   }
 
   disk {
